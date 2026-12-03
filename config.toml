@@ -1,8 +1,7 @@
 # ------------------------------------- #
 # ---- General Settings --------------- #
 # ------------------------------------- #
-baseURL = "https://haohui03.github.io/blog_repo/"
-canonifyURLs = true           # serve root-relative assets under the GitHub Pages project path
+baseURL = "https://haohui03.github.io/"
 title = "Yehh"
 theme = "hugo-theme-den"
 #enableRobotsTXT = true       # generate robots.txt
